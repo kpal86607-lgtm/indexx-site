@@ -1,0 +1,6 @@
+{
+  "appId": "com.vyascoaching.app",
+  "appName": "VYAS Coaching Classes",
+  "webDir": "./",
+  "bundledWebRuntime": false
+}
